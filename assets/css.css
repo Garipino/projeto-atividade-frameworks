@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'sunflower' ;
+    src: url(font/Sunflower.otf);
+}
+
+.cycle-text{
+    max-width: 60ch;
+}
+
+.font{
+    font-family: 'sunflower';
+}
+
+.img-cor{
+    filter: saturate(0.4);
+}
+
+header{
+    font-family: 'sunflower';
+
+}
+.ls-tight {
+  letter-spacing: -0.05em;
+}
+
+.ls-normal {
+  letter-spacing: 0;
+}
+
+.ls-wide {
+  letter-spacing: 0.1em;
+}
+
+.ls-wider {
+  letter-spacing: 0.25em;
+}
+
+.bg-verde-1{
+    background-color: #868C5B;
+
+}
+
+.bg-verde-2{
+    background-color: #F2E5AC;
+}
+
+.font-verde-1{
+      color: #868C5B;
+
+}
+
+.font-verde-2{
+    color: #F2E5AC;
+}
+
+.img-op{
+    background-image: url(img/flores.jpg);
+    opacity: 80%;
+    background-size: cover;
+}

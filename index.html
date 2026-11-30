@@ -4,36 +4,63 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Well Flora</title>
+    <link rel="stylesheet" href="assets/css.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 </head>
-<body class="m-5 p-2">
-    <div id="div-principal">
-        <div id="div-titulo" class=>
-            <h1 class="text-start fw-bold">Well Flora</h1>
-            <div id="div-container1">
-                <div>
-                    <form>
-                        <div id="nome">
-                            <input type="text" placeholder="Nome Completo">
-                        </div>
-                        <div id="email">
-                            <input type="text" placeholder="E-mail">
-                        </div>
-                        <div id="senha">
-                            <input type="text" placeholder="Senha">
-                        </div>
-                        <div id="confirmar-senha">
-                            <input type="text" placeholder="Confirmar Senha">
-                        </div>
-                        <div id="cadastrar">
-                            <button id="botao-cadastro"><i class="fa-solid fa-user"></i>Cadastrar-Se</button>
-                        </div>
-                    </form>   
+<body>
+    <div id="div-principal" class="bg-verde-2">  
+        <header class="bg-verde-1">
+            <div class=" d-flex flex-column">
+                <div id="div-titulo" class="p-3">
+                    <h1 class="text-center gap-5 ls-normal fs-2xl p-2">Well</h1>
+                    <h1 class="text-center fw-bold gap-9 ls-wide fs-4xl p-2">Flora</h1>
+                </div>
+                <div class="d-flex justify-content-center p-3">
+                    <img class="w-8 h-8 img-cor" src="assets/img/flor.png" alt="flor-well">
                 </div>
             </div>
-        </div>
+        </header>
+        <main>
+            <div class="d-flex flex-row">
+                <div class="d-flex flex-column justify-content-start m-6 p-12">
+                    <h1 class="font-verde-1 font">Well Flora</h1>
+                    <div class="d-flex font-verde-1 text-start mt-12">
+                        <p class="cycle-text fst-italic">A floricultura mais vislumbrante do bairro <span class="fw-bold">Teresópolis</span>. Com uma variação de escolha de flores para entregar para quem você gosta ou então para contemplar a beleza da natureza! Venha para a beleza da natureza! </p>
+                    </div>
+                </div>  
+                    <div class="d-flex justify-content-end">
+                        <img src="assets/img/floricultura.png" alt="floricultura">
+                    </div>
+                
+            </div>
+            <div class="bg-verde-1 p-1"></div>
+            <div class="img-op ">
+                <div id="div-container1" class="d-flex justify-content-center">
+                    <div id="form">
+                        <form>
+                            <div id="nome">
+                                <input type="text" placeholder="Nome Completo">
+                            </div>
+                            <div id="email">
+                                <input type="text" placeholder="E-mail">
+                            </div>
+                            <div id="senha">
+                                <input type="text" placeholder="Senha">
+                            </div>
+                            <div id="confirmar-senha">
+                                <input type="text" placeholder="Confirmar Senha">
+                            </div>
+                            <div id="cadastrar">
+                                <button id="botao-cadastro"><i class="fa-solid fa-user"></i>Cadastrar-Se</button>
+                            </div>
+                        </form>   
+                    </div>
+                </div>
+            </div>
+        
+        </main>
     </div>
 </body>
 </html>
