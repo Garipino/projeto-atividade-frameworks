@@ -103,3 +103,29 @@ button:hover{
     transform: translate(-2) scale(1.03);
 
 }
+
+@media screen and (max-width:768px) {
+
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    #div-principal{
+       
+    }
+
+    footer{
+       
+    }
+     header{
+       
+    }
+     main{
+       
+    }
+}
+
+   
+    
+ 
