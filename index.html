@@ -15,7 +15,7 @@
             <div class=" d-flex flex-column">
                 <div id="div-titulo" class="p-3">
                     <h1 class="text-center gap-5 ls-normal fs-2xl p-2">Well</h1>
-                    <h1 class="text-center fw-bold gap-9 ls-wide fs-4xl p-2">Flora</h1>
+                    <h1 class="text-center fw-bold ls-wide fs-4xl p-2">Flora</h1>
                 </div>
                 <div class="d-flex justify-content-center p-3">
                     <img class="animate__animated animate__rotateIn w-8 h-8 img-cor" src="assets/img/flor.png" alt="flor-well">
@@ -44,33 +44,47 @@
             </div>
             <div class="img-op d-flex justify-content-center">
                 <div id="div-container1" class="">
-                    <div id="form" class="d-flex justify-content-center bg-verde-1 p-12 redondo">
-                        <form class="p-12">
+                    <div id="form" class="d-flex justify-content-center bg-verde-1 ps-12 pe-12 pb-12 mt-12 redondo">
+                        <form class="pe-12 ps-12 me-12 ms-12 mt-12">
                             <div id="nome" class="p-3 d-flex flex-column">
                                 <label for="nome">Nome*</label>
-                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Nome Completo">
+                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="Nome Completo">
                             </div>
                             <div id="email" class="p-3 d-flex flex-column">
                                  <label for="nome">E-mail*</label>
-                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="E-mail">
+                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="E-mail">
                             </div>
                             <div id="senha" class="p-3 d-flex flex-column">
                                  <label for="senha">Senha*</label>
-                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Crie uma senha">
+                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Crie uma senha">
                             </div>
                             <div id="confirmar-senha" class="p-3 d-flex flex-column">
-                                 <label for="senha-confirmar">Confirmar Senha*</label>
-                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Confirmar Senha">
+                                <label for="senha-confirmar">Confirmar Senha*</label>
+                                <div>
+                                    <input class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Confirme a sua senha">
+                                </div>
                             </div>
-                            <div id="cadastrar" class="p-3">
-                                <button class="rounded border-0" id="botao-cadastro"><i class="fa-solid fa-user"></i>Cadastrar-Se</button>
+                            <div class="p-3 d-flex justify-content-centerflex-column">
+                                <i id="olho"class="fa-solid fa-eye-slash mt-1 me-11"></i>
+                                <div><p class="fw-bold">Ver Senha</p></div>
+                            </div>
+                            <div id="cadastrar" class="pe-3 ps-3 pb-6 d-flex justify-content-center mt-1">
+                                <button class="bg-marrom1 rounded-9 border border-3" id="botao-cadastro"><i class="fa-solid fa-user"></i> Cadastrar-se</button>
                             </div>
                         </form>   
                     </div>
                 </div>
-            </div>
-        
+            </div>    
         </main>
+        <footer>
+            <div class="bg-verde-1 p-12">
+                <div class="d-flex flex-row text-center fs-sm font-verde-2">
+                    <div class="col-4"><p>Well Flora™</p></div>
+                    <div class="col-4"><p>Direitos Reservados a Well Flora</p></div>
+                    <div class="col-4"><p>Well Flora©</p></div>
+                </div>
+            </div>
+        </footer>
     </div>
 </body>
 </html>

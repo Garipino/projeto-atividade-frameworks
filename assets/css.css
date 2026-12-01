@@ -44,6 +44,17 @@ header{
     background-color: #F2E5AC;
 }
 
+.bg-marrom1{
+    background-color: #8f5c3b;
+    border-color: #683c1e;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.font-blackGreen{
+    color: rgb(23, 24, 23);
+
+}
+
 .font-verde-1{
       color: #868C5B;
 
@@ -77,5 +88,18 @@ header{
 }
 
 .redondo{
-    border-radius: 0 0 20px 20px;
+    border-radius: 20px 20px 20px 20px;
+}
+
+.input{
+    width: 20px;
+    height: 18px;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: #683c1e;
+    border-color: #8f5c3b;
+    transform: translate(-2) scale(1.03);
+
 }
