@@ -50,11 +50,32 @@ header{
 }
 
 .font-verde-2{
-    color: #F2E5AC;
+    color: #f8efc6;
 }
 
 .img-op{
     background-image: url(img/flores.jpg);
     opacity: 80%;
     background-size: cover;
+    min-height: 100vh;
+    display: flex;
+}
+
+.banner{
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.imagem-fade {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center bottom;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 25%);
+    mask-image: linear-gradient(to right, transparent 0%, black 25%);
+}
+
+.redondo{
+    border-radius: 0 0 20px 20px;
 }

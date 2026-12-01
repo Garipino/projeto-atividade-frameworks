@@ -18,42 +18,52 @@
                     <h1 class="text-center fw-bold gap-9 ls-wide fs-4xl p-2">Flora</h1>
                 </div>
                 <div class="d-flex justify-content-center p-3">
-                    <img class="w-8 h-8 img-cor" src="assets/img/flor.png" alt="flor-well">
+                    <img class="animate__animated animate__rotateIn w-8 h-8 img-cor" src="assets/img/flor.png" alt="flor-well">
                 </div>
             </div>
         </header>
         <main>
-            <div class="d-flex flex-row">
-                <div class="d-flex flex-column justify-content-start m-6 p-12">
-                    <h1 class="font-verde-1 font">Well Flora</h1>
-                    <div class="d-flex font-verde-1 text-start mt-12">
-                        <p class="cycle-text fst-italic">A floricultura mais vislumbrante do bairro <span class="fw-bold">Teresópolis</span>. Com uma variação de escolha de flores para entregar para quem você gosta ou então para contemplar a beleza da natureza! Venha para a beleza da natureza! </p>
+            <div class="d-flex flex-row bg-verde-2 banner">
+                <div class="d-flex flex-column justify-content-center p-5 col-6">
+                    <h1 class="animate__animated animate__backInLeft font-verde-1 font">Well Flora</h1>
+                    <div class="d-flex font-verde-1 text-start mt-4">
+                        <p class="animate__animated animate__backInLeft cycle-text fst-italic">
+                        A floricultura mais vislumbrante do bairro <span class="fw-bold">Teresópolis</span>. 
+                        Com uma variação de escolha de flores para entregar para quem você gosta ou então para 
+                        contemplar a beleza da natureza! Venha vislumbrar a elegância que a natureza fornece!</p>
                     </div>
                 </div>  
-                    <div class="d-flex justify-content-end">
-                        <img src="assets/img/floricultura.png" alt="floricultura">
-                    </div>
-                
+                <div class="d-flex flex-grow-1">
+                    <img class="animate__animated animate__fadeIn imagem-fade" src="assets/img/floricultura.png" alt="floricultura">
+                </div> 
             </div>
-            <div class="bg-verde-1 p-1"></div>
-            <div class="img-op ">
-                <div id="div-container1" class="d-flex justify-content-center">
-                    <div id="form">
-                        <form>
-                            <div id="nome">
-                                <input type="text" placeholder="Nome Completo">
+            <div class="bg-verde-1 p-1">
+                <div class="text-center">
+                    <h3 class="font-verde-2">Cadastre-se para receber nossos mimos!</h3>
+                </div>
+            </div>
+            <div class="img-op d-flex justify-content-center">
+                <div id="div-container1" class="">
+                    <div id="form" class="d-flex justify-content-center bg-verde-1 p-12 redondo">
+                        <form class="p-12">
+                            <div id="nome" class="p-3 d-flex flex-column">
+                                <label for="nome">Nome*</label>
+                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Nome Completo">
                             </div>
-                            <div id="email">
-                                <input type="text" placeholder="E-mail">
+                            <div id="email" class="p-3 d-flex flex-column">
+                                 <label for="nome">E-mail*</label>
+                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="E-mail">
                             </div>
-                            <div id="senha">
-                                <input type="text" placeholder="Senha">
+                            <div id="senha" class="p-3 d-flex flex-column">
+                                 <label for="senha">Senha*</label>
+                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Crie uma senha">
                             </div>
-                            <div id="confirmar-senha">
-                                <input type="text" placeholder="Confirmar Senha">
+                            <div id="confirmar-senha" class="p-3 d-flex flex-column">
+                                 <label for="senha-confirmar">Confirmar Senha*</label>
+                                <input class="rounded border-0 bg-verde-2" type="text" placeholder="Confirmar Senha">
                             </div>
-                            <div id="cadastrar">
-                                <button id="botao-cadastro"><i class="fa-solid fa-user"></i>Cadastrar-Se</button>
+                            <div id="cadastrar" class="p-3">
+                                <button class="rounded border-0" id="botao-cadastro"><i class="fa-solid fa-user"></i>Cadastrar-Se</button>
                             </div>
                         </form>   
                     </div>
