@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Well Flora</title>
-    <link rel="stylesheet" href="assets/css.css">
+    <link rel="stylesheet" href="assets/style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
@@ -44,21 +44,25 @@
             </div>
             <div class="img-op d-flex justify-content-center">
                 <div id="div-container1" class="">
-                    <div id="form" class="d-flex justify-content-center bg-verde-1 ps-12 pe-12 pb-12 mt-12 redondo">
+                    <div id="form" class="d-flex justify-content-center flex-column bg-verde-1 ps-12 pe-12 pb-12 mt-12 redondo">
                         <form id="form" class="pe-12 ps-12 me-12 ms-12 mt-12">
                             <div id="nome" class="p-3 d-flex flex-column">
+                                <!-- Nome -->
                                 <label for="nome">Nome*</label>
-                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="Nome Completo">
+                                <input id="name" class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="Nome Completo">
                             </div>
                             <div id="email" class="p-3 d-flex flex-column">
-                                 <label for="nome">E-mail*</label>
-                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="E-mail">
+                                <!-- Email -->
+                                <label for="nome">E-mail*</label>
+                                <input id="email-input" class="rounded border-0 bg-verde-2 font-blackGreen" type="text" placeholder="E-mail">
                             </div>
                             <div id="senha" class="p-3 d-flex flex-column">
-                                 <label for="senha">Senha*</label>
+                                <!-- Senha -->
+                                <label for="senha">Senha*</label>
                                 <input id="senha-1" class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Crie uma senha">
                             </div>
                             <div id="confirmar-senha" class="p-3 d-flex flex-column">
+                                <!-- Confirmar Senha -->
                                 <label for="senha-confirmar">Confirmar Senha*</label>
                                 <div>
                                     <input id="senha-2" class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Confirme a sua senha">
@@ -68,31 +72,14 @@
                                 <i id="olho" class="fa-solid fa-eye-slash mt-1 me-11 hover" onclick="password1()"></i>
                                 <div><p id="ver-senha" class="fw-bold hover" onclick="password1()">Ver Senha</p></div>
                                 <script>
-                                    function password1(){
-                                        const textSenha = document.getElementById("ver-senha")
-                                        const senha = document.getElementById("senha-1")
-                                        const senha2 = document.getElementById("senha-2")
-                                        const olho = document.getElementById("olho")
-
-                                        if  (olho.classList.contains("fa-eye-slash") && textSenha.textContent == "Ver Senha") {
-                                            olho.classList.replace("fa-eye-slash", "fa-eye");
-                                            senha.type = "text"
-                                            senha2.type = "text"
-                                            textSenha.textContent = "Ocultar Senha"
-                                        } else{
-                                            olho.classList.replace("fa-eye", "fa-eye-slash");
-                                            senha.type = "password"
-                                            senha2.type = "password"
-                                            textSenha.textContent = "Ver Senha"
-                                        }
-                                    }
+                                   
 
                                 </script>
                             </div>
-                            <div id="cadastrar" class="pe-3 ps-3 pb-6 d-flex justify-content-center mt-1">
-                                <button class="bg-marrom1 rounded-9 border border-3" id="botao-cadastro"><i class="fa-solid fa-user"></i> Cadastrar-se</button>
+                        </form>
+                            <div id="cadastrar" class="d-flex justify-content-center">
+                               <button onclick="cadastro()" class="bg-marrom1 rounded-9 border border-3" id="botao-cadastro" ><i class="fa-solid fa-user"></i> Cadastrar-se</button>   
                             </div>
-                        </form>   
                     </div>
                 </div>
             </div>    
@@ -107,5 +94,6 @@
             </div>
         </footer>
     </div>
+    <script src="assets/script.js"></script>
 </body>
 </html>
