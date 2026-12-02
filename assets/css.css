@@ -104,28 +104,68 @@ button:hover{
 
 }
 
-@media screen and (max-width:768px) {
-
-    *{
-        margin: 0;
-        padding: 0;
+@media (max-width: 768px) {
+    #div-main1.banner {
+        flex-direction: column ;
+        height: auto;
     }
 
-    #div-principal{
-       
+    #div-main2 {
+        width: 100% ;
+        max-width: 100% ;
+        padding: 2rem 1.5rem ;
+        text-align: center;
     }
 
-    footer{
-       
+    #div-main2 .text-start {
+        text-align: center ;
+        justify-content: center;
     }
-     header{
-       
+
+    .imagem-fade {
+        height: 220px;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 25%);
+        mask-image: linear-gradient(to bottom, transparent 0%, black 25%);
     }
-     main{
-       
+
+    .img-op {
+        min-height: auto;
+        padding: 2rem 1rem;
+    }
+
+    #div-container1 {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    div #form {
+        padding: 1.5rem ;
+        margin-top: 0 ;
+        width: 100%;
+    }
+
+    form #form {
+        padding: 0 ;
+        margin: 0 ;
+        width: 100%;
+    }
+
+    form #form input {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    footer > div {
+        padding: 2rem 1rem ;
+    }
+
+    footer .flex-row {
+        flex-direction: column ;
+        gap: 0.5rem;
+    }
+
+    footer .col-4 {
+        width: 100% ;
+        max-width: 100% ;
     }
 }
-
-   
-    
- 
