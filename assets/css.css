@@ -104,6 +104,16 @@ button:hover{
 
 }
 
+.hover{
+
+}
+
+.hover:hover{
+    cursor: pointer;
+    
+
+}
+
 @media (max-width: 768px) {
     #div-main1.banner {
         flex-direction: column ;

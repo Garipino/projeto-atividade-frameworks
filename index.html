@@ -56,17 +56,38 @@
                             </div>
                             <div id="senha" class="p-3 d-flex flex-column">
                                  <label for="senha">Senha*</label>
-                                <input class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Crie uma senha">
+                                <input id="senha-1" class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Crie uma senha">
                             </div>
                             <div id="confirmar-senha" class="p-3 d-flex flex-column">
                                 <label for="senha-confirmar">Confirmar Senha*</label>
                                 <div>
-                                    <input class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Confirme a sua senha">
+                                    <input id="senha-2" class="rounded border-0 bg-verde-2 font-blackGreen" type="password" placeholder="Confirme a sua senha">
                                 </div>
                             </div>
                             <div class="p-3 d-flex justify-content-centerflex-column">
-                                <i id="olho"class="fa-solid fa-eye-slash mt-1 me-11"></i>
-                                <div><p class="fw-bold">Ver Senha</p></div>
+                                <i id="olho" class="fa-solid fa-eye-slash mt-1 me-11 hover" onclick="password1()"></i>
+                                <div><p id="ver-senha" class="fw-bold hover" onclick="password1()">Ver Senha</p></div>
+                                <script>
+                                    function password1(){
+                                        const textSenha = document.getElementById("ver-senha")
+                                        const senha = document.getElementById("senha-1")
+                                        const senha2 = document.getElementById("senha-2")
+                                        const olho = document.getElementById("olho")
+
+                                        if  (olho.classList.contains("fa-eye-slash") && textSenha.textContent == "Ver Senha") {
+                                            olho.classList.replace("fa-eye-slash", "fa-eye");
+                                            senha.type = "text"
+                                            senha2.type = "text"
+                                            textSenha.textContent = "Ocultar Senha"
+                                        } else{
+                                            olho.classList.replace("fa-eye", "fa-eye-slash");
+                                            senha.type = "password"
+                                            senha2.type = "password"
+                                            textSenha.textContent = "Ver Senha"
+                                        }
+                                    }
+
+                                </script>
                             </div>
                             <div id="cadastrar" class="pe-3 ps-3 pb-6 d-flex justify-content-center mt-1">
                                 <button class="bg-marrom1 rounded-9 border border-3" id="botao-cadastro"><i class="fa-solid fa-user"></i> Cadastrar-se</button>
